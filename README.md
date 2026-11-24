@@ -1,5 +1,8 @@
 # Network Watch
 
+Read [START-HERE.md](START-HERE.md) for a five-minute shift walkthrough and
+[PS.md](PS.md) for the challenge.
+
 I made this for the next shift at the campus network desk. It reads a flow
 export, calls out unusual port activity and large outbound flows, and puts
 the evidence in a page the shift can open.
